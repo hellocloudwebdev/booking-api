@@ -215,3 +215,11 @@ curl -X GET http://localhost:8000/api/v1/staff/bookings \
 #### 3. Remove a Holiday
 - **Method**: `DELETE /api/v1/staff/holidays/{id}`
 - **Headers**: `X-API-Key: salon-staff-secret-key-2026`
+
+---
+
+## Support
+
+If you find this project helpful, consider supporting my work:
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-neerajdeve-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/neerajdeve)
